@@ -64,7 +64,7 @@ for alarm in st.session_state.alarms:
     if alarm["active"] and alarm["time"] == current_hhmm and current_day in alarm["days"]:
         st.error(f"🔔 ALARM RINGING: {alarm['label']} ({alarm['time']})!")
         # Play an audio chime in the browser
-        st.audio("https://google.com", autoplay=True)
+        st.audio("https://cdn.jsdelivr.net/gh/wanniethecharacter/mp3-files@main/We%20Wish%20You%20a%20Merry%20Christmas.mp3", autoplay=True)
 
 # Refresh every second while open
 time.sleep(1)
